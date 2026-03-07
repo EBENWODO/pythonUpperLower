@@ -1,3 +1,3 @@
 # Python Upper Lower
-This is a python CLI game that allows the user to guess the number hidden.
-It gives hint wheather your guess is higher or lower hence the Upper Lower header
+This is a Python CLI game that allows user guess which artist has a higher instagram follower.
+It generate them at random and your scores compund if you make the right choice.
